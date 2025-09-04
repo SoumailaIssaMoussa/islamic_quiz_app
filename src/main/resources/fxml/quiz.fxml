@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.animation.FadeTransition?>
+<?import javafx.util.Duration?>
+
+<StackPane xmlns="http://javafx.com/javafx/17.0.6"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.islamic_game.ui.controllers.QuizController"
+           prefWidth="760" prefHeight="560"
+           style="-fx-background-color: linear-gradient(to bottom, #0f172a, #1e293b);"
+           stylesheets="@styles/quiz.css">
+
+    <!-- ================== CATEGORY SCREEN ================== -->
+    <VBox fx:id="categoryPane"
+          alignment="TOP_CENTER"
+          spacing="25"
+          visible="true"
+          styleClass="main-pane">
+
+        <padding>
+            <Insets top="25" right="25" bottom="25" left="25"/>
+        </padding>
+
+        <HBox alignment="CENTER_LEFT" spacing="20">
+            <!-- BACK TO MAIN SCREEN -->
+            <Button fx:id="backToMainBtn"
+                    text="⬅ Back"
+                    onAction="#backToMainMenu"
+                    styleClass="nav-button"
+                    prefWidth="200" prefHeight="60"/>
+            <Label text="📝 Islamic Quiz"
+                   style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill:#16a34a"/>
+        </HBox>
+
+        <VBox spacing="20" alignment="CENTER">
+            <Button fx:id="coranBtn" text="📖 Quran"
+                    onAction="#selectQuran"
+                    styleClass="nav-button"
+                    prefWidth="260" prefHeight="70"/>
+            <Button fx:id="ramadanBtn" text="🌙 Ramadan"
+                    onAction="#selectRamadan"
+                    styleClass="nav-button"
+                    prefWidth="260" prefHeight="70"/>
+            <Button fx:id="prieresBtn" text="🙏 Prayer"
+                    onAction="#selectPrayer"
+                    styleClass="nav-button"
+                    prefWidth="260" prefHeight="70"/>
+            <Button fx:id="prophetesBtn" text="👑 Prophets"
+                    onAction="#selectProphets"
+                    styleClass="nav-button"
+                    prefWidth="260" prefHeight="70"/>
+            <Button fx:id="croyanceBtn" text="☪ Belief"
+                    onAction="#selectBelief"
+                    styleClass="nav-button"
+                    prefWidth="260" prefHeight="70"/>
+        </VBox>
+    </VBox>
+
+    <!-- ================== LEVEL SCREEN ================== -->
+    <VBox fx:id="levelPane"
+          alignment="TOP_CENTER"
+          spacing="25"
+          visible="false"
+          styleClass="main-pane">
+
+        <padding>
+            <Insets top="25" right="25" bottom="25" left="25"/>
+        </padding>
+
+        <HBox alignment="CENTER_LEFT" spacing="20">
+            <Button fx:id="backToCategoriesBtn" text="⬅ Back" onAction="#backToCategories" styleClass="nav-button" prefWidth="200" prefHeight="60"/>
+            <Label fx:id="categoryTitle" text="Category"
+                   style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill:#16a34a"/>
+        </HBox>
+
+        <GridPane hgap="20" vgap="20" alignment="CENTER">
+            <Button fx:id="level1Btn" text="🔑 Level 1" onAction="#startLevel1" styleClass="level-btn-unlocked" prefWidth="220" prefHeight="70"/>
+            <Button fx:id="level2Btn" text="🔒 Level 2" onAction="#startLevel2" GridPane.columnIndex="1" styleClass="level-btn-locked" prefWidth="220" prefHeight="70"/>
+            <Button fx:id="level3Btn" text="🔒 Level 3" onAction="#startLevel3" GridPane.rowIndex="1" styleClass="level-btn-locked" prefWidth="220" prefHeight="70"/>
+            <Button fx:id="level4Btn" text="🔒 Level 4" onAction="#startLevel4" GridPane.rowIndex="1" GridPane.columnIndex="1" styleClass="level-btn-locked" prefWidth="220" prefHeight="70"/>
+            <Button fx:id="level5Btn" text="🔒 Level 5" onAction="#startLevel5" GridPane.rowIndex="2" styleClass="level-btn-locked" prefWidth="220" prefHeight="70"/>
+        </GridPane>
+    </VBox>
+
+    <!-- ================== QUIZ SCREEN ================== -->
+    <VBox fx:id="quizPane"
+          alignment="TOP_CENTER"
+          spacing="25"
+          visible="false"
+          styleClass="main-pane">
+
+        <padding>
+            <Insets top="25" right="25" bottom="25" left="25"/>
+        </padding>
+
+        <!-- Score + Timer -->
+        <HBox spacing="50" alignment="CENTER">
+            <Label fx:id="scoreLabel" text="✅ 0" style="-fx-font-size: 22px;" styleClass="score-label"/>
+            <Label fx:id="wrongLabel" text="❌ 0" style="-fx-font-size: 22px;" styleClass="wrong-label"/>
+            <ProgressBar fx:id="timeProgressBar" prefWidth="250" progress="1.0" styleClass="time-bar"/>
+            <Label fx:id="timerLabel" text="20s" style="-fx-font-size: 22px;" styleClass="timer-label"/>
+        </HBox>
+
+        <!-- Question -->
+        <Label fx:id="questionLabel"
+               text="Question here"
+               wrapText="true"
+               alignment="CENTER"
+               maxWidth="650"
+               style="-fx-font-size: 24px; -fx-font-weight: bold;"
+               styleClass="question-label"/>
+
+        <!-- Progress -->
+        <Label fx:id="progressLabel"
+               text=""
+               alignment="CENTER"
+               style="-fx-font-size: 20px;"
+               styleClass="progress-label"/>
+
+        <!-- Options -->
+        <VBox spacing="15" alignment="CENTER" maxWidth="550">
+            <Button fx:id="option1" text="Option 1" onAction="#handleOption1" styleClass="option-btn" prefWidth="450" prefHeight="60"/>
+            <Button fx:id="option2" text="Option 2" onAction="#handleOption2" styleClass="option-btn" prefWidth="450" prefHeight="60"/>
+            <Button fx:id="option3" text="Option 3" onAction="#handleOption3" styleClass="option-btn" prefWidth="450" prefHeight="60"/>
+            <Button fx:id="option4" text="Option 4" onAction="#handleOption4" styleClass="option-btn" prefWidth="450" prefHeight="60"/>
+        </VBox>
+
+        <!-- Navigation -->
+        <HBox spacing="30" alignment="CENTER">
+            <Button fx:id="backToLevelsBtn" text="⬅ Back" onAction="#backToLevels" styleClass="nav-button" prefWidth="200" prefHeight="60"/>
+            <Button fx:id="nextButton"
+                    text="➡ Next"
+                    onAction="#handleNext"
+                    styleClass="next-btn"
+                    prefWidth="240" prefHeight="65"/>
+        </HBox>
+    </VBox>
+
+    <!-- Animation -->
+    <fx:define>
+        <FadeTransition fx:id="fadeTransition"
+                        node="$questionLabel"
+                        duration="0.4s"
+                        fromValue="0.5"
+                        toValue="1.0"/>
+    </fx:define>
+</StackPane>

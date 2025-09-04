@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.6"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.islamic_game.ui.controllers.ShareController"
+      spacing="20" alignment="CENTER"
+      stylesheets="@styles/share.css"
+      styleClass="share-root">
+
+    <padding>
+        <Insets top="25" right="35" bottom="25" left="35"/>
+    </padding>
+
+    <!-- Link field -->
+    <TextField fx:id="shareLinkField"
+               promptText="🔗 Link to share"
+               prefWidth="320"
+               styleClass="share-field"/>
+
+    <!-- Copy button -->
+    <Button text="📋 Copy Link"
+            onAction="#handleCopyLink"
+            styleClass="copy-button"/>
+
+    <!-- Close button -->
+    <Button text="✖ Close"
+            onAction="#handleClose"
+            styleClass="close-button"/>
+
+</VBox>

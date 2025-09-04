@@ -1,0 +1,65 @@
+/* ----------------- Fond général ----------------- */
+.root {
+    -fx-background-color: linear-gradient(to bottom, #0d1b2a, #1b263b);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* ----------------- Nom d'Allah ----------------- */
+.allah-title {
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-font-family: "Amiri", "Traditional Arabic", "Segoe UI", sans-serif;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0.5, 0, 3);
+}
+
+/* ----------------- Titre principal ----------------- */
+.main-title {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f5c518;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 4, 0.3, 0, 2);
+    -fx-alignment: center;
+}
+
+/* ----------------- Boutons du menu ----------------- */
+.menu-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #28a745;   /* contour vert */
+    -fx-border-width: 2;
+    -fx-text-fill: #28a745;      /* texte vert */
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-pref-width: 280px;       /* largeur agrandie */
+    -fx-pref-height: 65px;       /* hauteur agrandie */
+    -fx-padding: 12 20 12 20;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0.4, 0, 3);
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+/* ----------------- Hover (au survol) ----------------- */
+.menu-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #28a745, #218838); /* vert dégradé */
+    -fx-text-fill: white;
+    -fx-scale-x: 1.06;
+    -fx-scale-y: 1.06;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.45), 8, 0.5, 0, 4);
+}
+
+/* ----------------- Bouton pressé (clic) ----------------- */
+.menu-button:pressed {
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+    -fx-background-color: #1e7e34; /* vert foncé appuyé */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 3, 0.3, 0, 2);
+}
+
+/* ----------------- VBox principal ----------------- */
+.vbox {
+    -fx-alignment: center;
+    -fx-spacing: 25;
+    -fx-padding: 40 30 40 30;
+}

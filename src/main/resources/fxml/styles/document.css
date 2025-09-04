@@ -1,0 +1,143 @@
+/* ----------------- Fond général ----------------- */
+.root {
+    -fx-background-color: linear-gradient(to bottom, #0d1b2a, #1b263b); /* Bleu nuit profond */
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-padding: 20;
+}
+
+/* ----------------- Boutons de navigation ----------------- */
+.nav-button {
+    -fx-background-color: transparent; /* par défaut, juste bord vert */
+    -fx-border-color: #28a745;         /* vert */
+    -fx-border-width: 2;
+    -fx-text-fill: #28a745;            /* texte vert */
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-cursor: hand;
+    -fx-padding: 10 25 10 25;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0.3, 0, 2);
+    -fx-transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+/* État actif ou sélectionné : bouton rempli */
+.nav-button:focused, .nav-button:selected {
+    -fx-background-color: linear-gradient(to bottom, #28a745, #218838); /* vert foncé */
+    -fx-text-fill: #0d1b2a;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 6, 0.4, 0, 3);
+}
+
+/* ----------------- Bouton Retour ----------------- */
+#backButton {
+    -fx-background-color: #28a745; /* vert */
+    -fx-text-fill: #0d1b2a;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-cursor: hand;
+}
+
+#backButton:hover {
+    -fx-background-color: #218838; /* vert foncé */
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+/* ----------------- Labels ----------------- */
+.label {
+    -fx-text-fill: #28a745; /* vert */
+    -fx-font-weight: bold;
+    -fx-font-size: 22px;
+}
+
+/* ----------------- ListView ----------------- */
+.list-view {
+    -fx-background-color: #1b263b; /* Bleu nuit */
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-border-color: #28a745; /* vert */
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 10, 0.3, 0, 3);
+    -fx-font-size: 15px;
+    -fx-text-fill: #e0e0e0; /* Gris clair */
+}
+
+.list-cell {
+    -fx-background-color: #162447; /* Bleu profond */
+    -fx-padding: 12 18 12 18;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: transparent;
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 15px;
+}
+
+.list-cell:hover {
+    -fx-background-color: #1b263b; /* Bleu nuit légèrement plus clair */
+    -fx-text-fill: #28a745;        /* vert au hover */
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.list-cell:filled:selected, .list-cell:filled:selected:hover {
+    -fx-background-color: #28a745; /* vert */
+    -fx-text-fill: #0d1b2a;        /* Bleu nuit */
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 8, 0.4, 0, 3);
+}
+
+/* ----------------- Paragraphes et textes ----------------- */
+.paragraph {
+    -fx-text-fill: #28a745; /* vert */
+    -fx-font-size: 16px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-line-spacing: 4;
+    -fx-wrap-text: true;
+}
+
+.paragraph:hover {
+    -fx-text-fill: #5cd65c; /* vert plus lumineux au hover */
+    -fx-scale-x: 1.01;
+    -fx-scale-y: 1.01;
+}
+
+/* ----------------- Titres de sections ----------------- */
+.section-title {
+    -fx-text-fill: #28a745; /* vert */
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 5 0 10 0;
+}
+
+/* ----------------- Mots ou citations surlignés ----------------- */
+.highlight {
+    -fx-text-fill: #ffffff; /* Blanc pur */
+    -fx-font-weight: bold;
+    -fx-font-style: italic;
+}
+
+/* ----------------- HBox et VBox ----------------- */
+.hbox, .vbox {
+    -fx-spacing: 15;
+}
+
+/* ----------------- ScrollBar ListView ----------------- */
+.list-view .scroll-bar:vertical {
+    -fx-background-color: #0d1b2a;
+}
+
+.list-view .scroll-bar:horizontal {
+    -fx-background-color: #0d1b2a;
+}
+
+.list-view .scroll-bar .thumb {
+    -fx-background-color: #28a745; /* vert */
+    -fx-background-radius: 10;
+}

@@ -1,0 +1,70 @@
+/* ===========================
+   Styles pour Review.fxml
+   =========================== */
+
+.review-root {
+    -fx-background-color: linear-gradient(to bottom, #fdf6e3, #f5deb3);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-radius: 15;
+    -fx-padding: 25;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 8, 0.3, 0, 3);
+}
+
+/* Titre */
+.review-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0d1b2a;
+    -fx-padding: 5 0 15 0;
+}
+
+/* Zone texte */
+.review-textarea {
+    -fx-font-size: 14px;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #268bd2;
+    -fx-border-width: 2;
+    -fx-padding: 10;
+    -fx-background-color: white;
+}
+
+/* Bouton Submit */
+.submit-button {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-pref-width: 120px;
+    -fx-padding: 10;
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0.3, 0, 3);
+}
+
+.submit-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #4CAF50, #388e3c);
+    -fx-scale-x: 1.07;
+    -fx-scale-y: 1.07;
+}
+
+/* Bouton Close */
+.close-button {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-pref-width: 120px;
+    -fx-padding: 10;
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0.3, 0, 3);
+}
+
+.close-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #f44336, #a71d2a);
+    -fx-scale-x: 1.07;
+    -fx-scale-y: 1.07;
+}

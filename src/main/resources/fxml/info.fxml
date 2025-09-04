@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.6"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.islamic_game.ui.controllers.InfoController"
+            stylesheets="@styles/info.css"
+            styleClass="info-root">
+
+    <!-- Header -->
+    <top>
+        <Label text="ℹ️ About Islamic Game"
+               styleClass="info-title">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+        </Label>
+    </top>
+
+    <!-- Central Content -->
+    <center>
+        <VBox spacing="18" alignment="CENTER_LEFT" styleClass="info-box">
+            <padding>
+                <Insets top="20" right="50" bottom="20" left="50"/>
+            </padding>
+            <Label text="📌 App Name: Islamic Game" styleClass="info-label"/>
+            <Label text="🔖 Version: 1.0" styleClass="info-label"/>
+            <Label text="👨‍💻 Developer: Ismael Issa" styleClass="info-label"/>
+            <Label text="✉️ Email: isamelissamaza@gmail.com" styleClass="info-label"/>
+        </VBox>
+    </center>
+
+    <!-- Footer -->
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" spacing="10">
+            <padding>
+                <Insets top="10" right="20" bottom="20" left="20"/>
+            </padding>
+            <Button text="✖ Close" onAction="#handleClose" styleClass="close-button"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.6"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.islamic_game.ui.controllers.ReviewController"
+      spacing="20" alignment="CENTER"
+      stylesheets="@styles/review.css"
+      styleClass="review-root">
+
+    <!-- Titre -->
+    <Label text="⭐ Submit Your Review"
+           styleClass="review-title"/>
+
+    <!-- Zone de texte -->
+    <TextArea fx:id="reviewTextArea"
+              promptText="✍️ Write your review here..."
+              prefWidth="400"
+              prefHeight="200"
+              wrapText="true"
+              styleClass="review-textarea"/>
+
+    <!-- Boutons -->
+    <HBox spacing="15" alignment="CENTER">
+        <Button text="✅ Submit"
+                onAction="#handleSubmit"
+                styleClass="submit-button"/>
+        <Button fx:id="closeButton"
+                text="✖ Close"
+                onAction="#handleClose"
+                styleClass="close-button"/>
+    </HBox>
+
+</VBox>
